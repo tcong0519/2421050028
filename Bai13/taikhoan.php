@@ -7,7 +7,7 @@
 
     <style>
         table{
-            width: 100%;
+            /* width: 100%; */
             margin-top: 20px;
         }
         tr ,th ,td{
