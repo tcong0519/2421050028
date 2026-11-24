@@ -20,6 +20,13 @@
             padding: 10px;
             margin-bottom: 20px;
         }
+        .capnhat{
+            background-color: #282C34;
+
+        }
+        .xoa{
+            background-color:   red;
+        }
     </style>
 </head>
 
@@ -41,6 +48,7 @@
             <th>Ngày sinh</th>
             <th>Số điện thoại</th>
             <th>Giới tính</th>
+            <th>Chức năng</th>
         </tr>
         <?php 
             while($row = mysqli_fetch_assoc($result))
@@ -55,6 +63,10 @@
             <td><?php echo $row['ngay_sinh'] ?></td>
             <td><?php echo $row['sdt'] ?></td>
             <td><?php echo $row['gioi_tinh'] ?></td>
+            <td>
+                <a href="index.php?page_layout=capnhattaikhoan&id=<?php echo $row['id'] ?>" class="capnhat">Cập nhật</a>
+                <a href="index.php?page_layout=xoataikhoan&id=<?php echo $row['id'] ?>" class="xoa">Xóa</a>
+            </td>
         </tr>
         <?php 
             }
