@@ -20,6 +20,7 @@
         ul{
             list-style: none;
             display: flex;
+            justify-content: space-around;
             gap: 10px;
             background-color: #282C34;
             padding: 15px;
@@ -40,6 +41,8 @@
                 <li><a href="index.php?page_layout=taikhoan">Tài khoản</a></li>
                 <li><a href="index.php?page_layout=danhmuc">Danh mục</a></li>
                 <li><a href="index.php?page_layout=phim">Phim</a></li>
+                <li><a href="index.php?page_layout=daodien">Đạo Diễn</a></li>
+                <li><a href="index.php?page_layout=dienvien">Diễn Viên</a></li>
             </ul>
         </nav>
     </header>
@@ -85,6 +88,30 @@
                     break;
                 case 'xoadanhmuc':
                     include 'xoadanhmuc.php';
+                    break;
+                case 'daodien':
+                    include 'daodien.php';
+                    break;
+                case 'themdaodien':
+                    include 'themdaodien.php';
+                    break;
+                case 'capnhatdaodien':
+                    include 'capnhatdaodien.php';
+                    break;
+                case 'xoadaodien':
+                    include 'xoadaodien.php';
+                    break;
+                case 'dienvien':
+                    include 'dienvien.php';
+                    break;
+                case 'themdienvien':
+                    include 'themdienvien.php';
+                    break;
+                case 'capnhatdienvien':
+                    include 'capnhatdienvien.php';
+                    break;
+                case 'xoadienvien':
+                    include 'xoadienvien.php';
                     break;
                 
             }
