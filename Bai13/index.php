@@ -1,3 +1,11 @@
+ <?php
+        ob_start();
+        session_start();
+        if(!isset($_SESSION['dangnhap']) && $_SESSION['dangnhap'] =="thanhcong"){
+            header("Location: dangnhap.php");
+        }
+        include 'connect.php';
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -25,13 +33,6 @@
     </style>
 </head>
 <body>
-    <?php
-        session_start();
-        if(!isset($_SESSION['dangnhap']) && $_SESSION['dangnhap'] =="thanhcong"){
-            header("Location: dangnhap.php");
-        }
-        include 'connect.php';
-    ?>
     <header>
         <nav>
             <ul>
