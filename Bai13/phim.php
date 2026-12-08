@@ -70,7 +70,9 @@
             <td><?php echo $row['ten_the_loai'] ?></td>
             <td><?php echo $row['mo_ta'] ?></td>
             <td><?php echo $row['trailer'] ?></td>
-            <td><?php echo $row['poster'] ?></td>
+            <td>
+                <img src="<?php echo $row['poster'] ?>" width="80">
+            </td>
             <td>
                 <a href="index.php?page_layout=capnhatphim&id=<?php echo $row['id'] ?>" class="capnhat">Cập nhật</a>
                 <a href="index.php?page_layout=xoaphim&id=<?php echo $row['id'] ?>" class="xoa">Xóa</a>

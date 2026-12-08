@@ -113,6 +113,9 @@
                 case 'xoadienvien':
                     include 'xoadienvien.php';
                     break;
+                default:
+                    include 'trangchu.php';
+                    break;
                 
             }
         }

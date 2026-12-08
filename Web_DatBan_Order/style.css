@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+}
+.danh-muc {
+    background-color: #5A3825;
+    display: flex;
+    justify-content: space-between;  
+    align-items: center;          
+    padding: 10px 30px;
+}
+.danh-sach-muc{
+    display: flex;
+    list-style: none;
+    gap:20px;
+}
+.danh-muc a{
+    color: white;
+    text-decoration: none;
+}
+.danh-muc a:hover{
+    color: bisque;
+}
+.banner{
+    background-color: #E8D8C3;
+    border-radius: 10px;
+    padding: 40px;
+    margin: 20px;
+    text-align: center;
+}
+main{
+    display: flex;
+    height: 100%;
+}
+.trai{
+    /* background-color: #E8D8C3; */
+    width: 25%;
+}
+.order{
+    width: 70%;
+    border:1px solid #5A3825;
+    border-radius: 10px;
+    margin: 15px;
+    padding: 15px;
+}
+button{
+    width: 80%;
+    color:aliceblue;
+    background-color: #5A3825;
+    padding: 7px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.phai{
+    /* //background-color: crimson; */
+    width: 80%;
+}
+.mon{
+    width: 25%;
+    border:1px solid black;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 10px;
+}
+.mon img{
+    width: 200px;
+    height: 100px;
+}
+.ten-mon{
+    font-weight: bold;
+}
+.danh-sach-mon{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+table{
+    width: 99%;
+    height: 200px;
+    border: 1px solid black;
+}
+th,tr,td{
+    border: 1px solid black;
+    text-align: center;
+}
+th{
+    background-color: #E8D8C3;
+}
+footer{
+    background-color: #333333;
+    color: aliceblue;
+    text-align: center;
+    padding: 10px;
+    margin-top: 15px;
+}

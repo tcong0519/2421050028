@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+        }
+        .logo{
+            width:50px;
+            padding:0;
+        }
+        .danh-muc {
+            background-color: #5A3825;
+            display: flex;
+            justify-content: space-between;  
+            align-items: center;          
+            padding: 10px 30px;
+        }
+        .danh-sach-muc{
+            display: flex;
+            list-style: none;
+            gap:20px;
+        }
+        .danh-muc a{
+            color: white;
+            text-decoration: none;
+        }
+        .danh-muc a:hover{
+            color: bisque;
+        }
+        main{
+            display: flex;
+            justify-content: space-around;
+            height: 100%;
+            margin: 20px;
+        }
+        .trai{
+            height: 100%;
+            border:1px solid black;
+            margin-right: 20px;
+        }
+        .phai{
+            width: 80%;
+        }
+        .danh-sach-sach{
+            width: 100%;
+            display: flex;
+            gap:20px;
+            padding: 0px 20px;
+        }
+        .sach{
+            width: 25%;
+            border:1px solid black;
+            border-radius: 10px;
+            text-align: center;
+            padding-top: 10px;
+        }
+        h2{
+            padding: 20px;
+        }
+        footer{
+            background-color: #333333;
+            list-style-type: none;
+            text-align: center;
+            padding: 10px;
+            margin-top: 15px;
+            text-decoration: none;  
+        }
+        footer a{
+            color: aliceblue;
+            gap:20px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="danh-muc">
+        <a href="#" ><img src="meme.jpg" class="logo"></a>
+        <ul class="danh-sach-muc">
+            <li><a href="#">Khám Phá</a></li>
+            <li><a href="#">Danh Mục</a></li>
+            <li><a href="#">Sản Phẩm</a></li>
+            <li><a href="#">Hỗ Trợ</a></li>
+        </ul>
+        <div class="chuc-nang">
+        <div class="tim-kiem">
+            <input type="text" placeholder="Tim kiem sach">
+        </div>
+    </div>
+    </nav>
+    <main>
+        <div class="trai">
+            <h2>Nội dung</h2>
+            <p>Đây là cửa hàng sách uy tín độc quyền , đủ các thể loại sách mới</p>
+        </div>
+        <div class="trai">
+
+                <div class="khoi-dang-nhap">
+                    <form action="">
+                        <div class="khoi-thong-tin">
+                            <p>Tai khoản</p>
+                            <input type="text" name="tai-khoan" placeholder="User">
+                        </div>
+                        <div class="khoi-mat-khau">
+                            <p>Mật khẩu</p>
+                            <input type="password" name="mat-khau" placeholder="password">
+                        </div>
+                        <div class="quen-mat-khau">
+                            <a class="quen-mat-khau-lien-ket">Quên mật khẩu?</a>
+                        </div>
+                        <div>
+                            <button class="login">Đăng ký</button>
+                            <button class="login">Đăng nhập</button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+    </main>
+    <h2>Sach noi bat</h2>
+    <div class="danh-sach-sach">
+        <div class="sach">
+            <img src="meme.jpg">
+            <p class="ten-sach">Sach 1</p>
+            <p class="tacgia">Tac gia 1</p>
+        </div>
+        <div class="sach">
+            <img src="meme.jpg">
+            <p class="ten-sach">Sach 2</p>
+            <p class="tacgia">Tac gia 2</p>
+        </div>
+        <div class="sach">
+            <img src="meme.jpg">
+            <p class="ten-sach">Sach 3</p>
+            <p class="tacgia">Tac gia 3</p>
+        </div>
+        <div class="sach">
+            <img src="meme.jpg">
+            <p class="ten-sach">Sach 4</p>
+            <p class="tacgia">Tac gia 4</p>
+        </div>
+    </div>
+    <h2>Sach moi</h2>
+    <div class="danh-sach-sach">
+        <div class="sach">
+            <img src="meme.jpg">
+            <p class="ten-sach">Sach 1</p>
+            <p class="tacgia">Tac gia 1</p>
+        </div>
+        <div class="sach">
+            <img src="meme.jpg">
+            <p class="ten-sach">Sach 2</p>
+            <p class="tacgia">Tac gia 2</p>
+        </div>
+        <div class="sach">
+            <img src="meme.jpg">
+            <p class="ten-sach">Sach 3</p>
+            <p class="tacgia">Tac gia 3</p>
+        </div>
+        <div class="sach">
+            <img src="meme.jpg">
+            <p class="ten-sach">Sach 4</p>
+            <p class="tacgia">Tac gia 4</p>
+        </div>
+    </div>
+    <footer>
+        <a href="#">Thông tin liên hệ </a>
+        <a href="#">Liên kết </a>
+        <a href="#">Bản quyền</a>
+    </footer>
+</body>
+</html>

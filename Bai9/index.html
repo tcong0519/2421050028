@@ -27,26 +27,35 @@
     </div>
 
     <script>
-        var cheDo = true;
-        function doiCheDo(){
-            if(cheDo){
-                document.getElementsByTagName("body")[0].style = "background-color: black";
-                document.getElementsByClassName("che-do")[0].style = "color: white";
-                document.getElementsByClassName("che-do")[0].innerHTML = "Chế độ tối";
-                document.getElementsByTagName("img")[0].src="../anh/mattrang.png";
-                cheDo = false;
-            }
-            else
-            {
-                document.getElementsByTagName("body")[0].style = "background-color: white";
-                document.getElementsByClassName("che-do")[0].style = "color: black";
-                document.getElementsByClassName("che-do")[0].innerHTML = "Chế độ sáng";
-                document.getElementsByTagName("img")[0].src="../anh/mattroi.png";
-                cheDo = true;
+        // var cheDo = true;
+        // function doiCheDo(){
+        //     if(cheDo){
+        //         document.getElementsByTagName("body")[0].style = "background-color: black";
+        //         document.getElementsByClassName("che-do")[0].style = "color: white";
+        //         document.getElementsByClassName("che-do")[0].innerHTML = "Chế độ tối";
+        //         document.getElementsByTagName("img")[0].src="../anh/mattrang.png";
+        //         cheDo = false;
+        //     }
+        //     else
+        //     {
+        //         document.getElementsByTagName("body")[0].style = "background-color: white";
+        //         document.getElementsByClassName("che-do")[0].style = "color: black";
+        //         document.getElementsByClassName("che-do")[0].innerHTML = "Chế độ sáng";
+        //         document.getElementsByTagName("img")[0].src="../anh/mattroi.png";
+        //         cheDo = true;
+        //     }
+            
+
+            var cheDo = true;
+            function doiCheDo() {
+                document.body.style.backgroundColor = cheDo ? "black" : "white";
+                document.getElementsByClassName("che-do")[0].style = cheDo ? "color: white" : "color: black";
+                document.getElementsByClassName("che-do")[0].innerHTML = cheDo ? "Chế độ tối" : "Chế độ sáng";
+                document.getElementsByTagName("img")[0].src = cheDo ? "../anh/mattrang.png" : "../anh/mattroi.png";
+                cheDo = !cheDo;
             }
             
-            
-        }
+        
     </script>
 </body>
 </html>
