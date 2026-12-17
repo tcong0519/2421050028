@@ -59,16 +59,18 @@
                 <div class="phim">
                     <?php while($phim = mysqli_fetch_array($danhSachPhim)){ ?>
                         <div style="width: 18%; text-align: center;">
-                            <?php 
-                                if(!empty($phim['poster'])){
-                                    $url = "../bai13/" . $phim['poster'];
-                                }
-                                else{
-                                    $url = "../../anh/not_found.png";
-                                }
-                            ?>
-                            <img class="phim-poster" style="width: 100%;" src="../<?php echo $url ?>" alt="">
-                            <p><?php echo $phim['ten_phim'] ?></p>
+                            <a href="chitietphim.php?id=<?php echo $phim['id'] ?>" style="text-decoration: none; color: white;">
+                                <?php 
+                                    if(!empty($phim['poster'])){
+                                        $url = "../bai13/" . $phim['poster'];
+                                    }
+                                    else{
+                                        $url = "../../anh/not_found.png";
+                                    }
+                                ?>
+                                <img class="phim-poster" style="width: 100%;" src="../<?php echo $url ?>" alt="">
+                                <p><?php echo $phim['ten_phim'] ?></p>
+                            </a>
                         </div>
                     <?php } ?>
                 </div>
@@ -105,12 +107,6 @@
                     <div class="nhan-vat">
                         <img src="../../anh/phim1 (1).png" alt="">
                     </div>
-                    <div class="nhan-vat">
-                        <img src="../../anh/phim1 (1).png" alt="">
-                    </div>
-                    <div class="nhan-vat">
-                        <img src="../../anh/phim1 (1).png" alt="">
-                    </div>      
                 </div>
             </div>
     </main>
